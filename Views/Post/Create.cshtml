@@ -1,0 +1,19 @@
+@model MvcMovie.Models.Post
+
+<h2>Create New Post</h2>
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="UserId" class="form-label">User ID</label>
+        <input asp-for="UserId" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="ImagePath" class="form-label">Image Filename (e.g., img/1.webp)</label>
+        <input asp-for="ImagePath" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Caption" class="form-label"></label>
+        <textarea asp-for="Caption" class="form-control"></textarea>
+    </div>
+    <button type="submit" class="btn btn-success">Share Post</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

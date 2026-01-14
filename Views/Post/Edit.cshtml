@@ -1,0 +1,16 @@
+@model MvcMovie.Models.Post
+
+<h2>Edit Post</h2>
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label asp-for="ImagePath" class="form-label"></label>
+        <input asp-for="ImagePath" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Caption" class="form-label"></label>
+        <textarea asp-for="Caption" class="form-control"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Update Post</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

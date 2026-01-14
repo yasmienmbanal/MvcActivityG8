@@ -1,0 +1,75 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+body {
+  background-color: #edfafe;
+  min-height: 100vh;
+            /* IMPORTANT: Padding to prevent content from being hidden behind the fixed footer */
+  padding-bottom: 70px; 
+}
+.navbar {
+    background-color: #AEDEFC;
+    border-bottom: 1px solid #dbdbdb;
+    height: 80px;
+    
+    /* Add these properties for layout: */
+    display: flex;
+    align-items: center; /* Vertically center the contents */
+    padding: 0 15px; /* Add some padding on the sides */
+}
+
+.logo {
+    height: 70px; /* Keep this in sync with the height provided in your original image tag */
+    width: auto;
+    margin-right: 8px; /* The margin you requested */
+}
+
+/* Fixed Instagram-Style Footer */
+.footer {
+    /* This makes the footer stick to the bottom of the viewport */
+    position: fixed; 
+    bottom: 0;
+    width: 100%;
+    z-index: 1030; 
+    
+    background-color: #AEDEFC; 
+    border-top: 1px solid #dbdbdb;
+    color: #8e8e8e; 
+    padding: 10px 0;
+    text-align: center;
+    font-size: 0.75rem; 
+}
+.footer a {
+    color: #00376B;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: 500;
+}
+.footer a:hover {
+    text-decoration: underline;
+}

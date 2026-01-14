@@ -1,0 +1,76 @@
+body, html {
+            height: 100%;
+            margin: 0;
+            /* Update 'your-background.jpg' to your actual file name in wwwroot/images */
+            background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), 
+                        url('/img/3.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .main-wrapper {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .auth-card {
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            width: 100%;
+            max-width: 350px;
+            border-radius: 3px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .logo-text {
+            font-family: 'Billabong', cursive; /* Ensure you have this font linked or use a similar serif font */
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #262626;
+        }
+
+        .form-control {
+            background-color: #fafafa;
+            border: 1px solid #dbdbdb;
+            font-size: 0.85rem;
+            border-radius: 3px;
+        }
+
+        .btn-primary {
+            background-color: #0095f6;
+            border: none;
+            font-weight: bold;
+        }
+
+        .signup-box {
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 20px;
+            width: 100%;
+            max-width: 350px;
+            margin-top: 10px;
+            text-align: center;
+            border-radius: 3px;
+        }
+
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .auth-card {
+            background: white;
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            width: 100%;
+            max-width: 350px;
+        }
+        
+        .logo-text { font-family: 'Billabong', cursive; font-size: 3rem; }
+        .form-control { background-color: #fafafa; border: 1px solid #dbdbdb; font-size: 0.85rem; }
+        .signup-box { background: white; border: 1px solid #dbdbdb; padding: 20px; width: 100%; max-width: 350px; margin-top: 10px; text-align: center; }

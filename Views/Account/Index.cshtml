@@ -1,0 +1,40 @@
+@model IEnumerable<MvcMovie.Models.Account>
+
+@{
+    ViewData["Title"] = "Accounts";
+}
+
+<h2>Account List</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>Created At</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var account in Model)
+{
+        <tr>
+            <td>@account.Id</td>
+            <td>@account.Username</td>
+            <td>@account.Email</td>
+            <td>@account.Password</td>
+            <td>@account.CreatedAt.ToString("yyyy-MM-dd HH:mm")</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@account.Id" class="btn btn-warning btn-sm">Edit</a>
+                <a asp-action="Delete" asp-route-id="@account.Id" class="btn btn-danger btn-sm">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
